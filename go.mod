@@ -3,7 +3,7 @@ module lsky-upload
 go 1.26
 
 require (
-	github.com/tidwall/gjson v1.22.3
+	github.com/tidwall/gjson v1.22.4
 	gopkg.in/yaml.v3 v3.0.1
 )
 
